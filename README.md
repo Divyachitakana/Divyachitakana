@@ -12,11 +12,11 @@
 </h3>
 
 <p align="center">
-  Generative AI • Machine Learning • LLMs • RAG • Data Analytics
+  Artificial Intelligence • Generative AI • Machine Learning • Data Engineering
 </p>
 
 <p align="center">
-  Exploring emerging technologies and building practical solutions to real-world problems.
+  Building intelligent applications, reliable data pipelines and practical solutions to real-world problems.
 </p>
 
 <p align="center">
@@ -39,18 +39,18 @@
 
 ## 👩‍💻 About Me
 
-I'm a final-year B.Tech Computer Science and Engineering student at **Dhanekula Institute of Engineering & Technology (2023–2027)** with a strong interest in Artificial Intelligence, Machine Learning and Generative AI.
+I'm a final-year B.Tech Computer Science and Engineering student at **Dhanekula Institute of Engineering & Technology (2023–2027)** with a strong interest in Artificial Intelligence, Machine Learning, Generative AI and Data Engineering.
 
-I enjoy exploring new technologies, developing practical applications and applying data-driven approaches to solve real-world challenges.
+I enjoy transforming ideas into practical applications, exploring intelligent systems and working with data to solve real-world challenges. My hands-on experience spans AI-powered applications, retrieval-augmented generation, machine learning inference, backend development and data engineering pipelines.
 
 - 🎓 Pursuing B.Tech in Computer Science and Engineering.
 - 🤖 Currently an AI Trainee at Calibo AI Academy.
 - 💼 Completed virtual internships at Infosys Springboard and Blackbucks.
-- 🧠 Exploring Generative AI, Large Language Models and Retrieval-Augmented Generation.
-- 📊 Developing skills in Data Analytics and Data Engineering.
+- 🧠 Building applications using Generative AI, LLMs, RAG and AI agents.
+- ⚙️ Developing ETL and ELT pipelines using Python, SQL and MySQL.
+- 📊 Exploring data analytics, visualization and business intelligence.
 - 🔍 Interested in Explainable AI and responsible machine learning.
-- 🌱 Continuously learning through hands-on projects and business use cases.
-- 🤝 Open to learning opportunities, collaborations and entry-level technology roles.
+- 🤝 Open to collaborations, learning opportunities and entry-level technology roles.
 
 ---
 
@@ -70,73 +70,184 @@ I enjoy exploring new technologies, developing practical applications and applyi
 ![LLMs](https://img.shields.io/badge/LLMs-2563EB?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-0891B2?style=for-the-badge)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-475569?style=for-the-badge)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-6366F1?style=for-the-badge)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white)
 
-### Data Analysis & Visualization
+### Data Engineering & Analytics
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![ETL](https://img.shields.io/badge/ETL-0F766E?style=for-the-badge)
+![ELT](https://img.shields.io/badge/ELT-0369A1?style=for-the-badge)
+![Data Pipelines](https://img.shields.io/badge/Data_Pipelines-475569?style=for-the-badge)
+![Data Validation](https://img.shields.io/badge/Data_Validation-15803D?style=for-the-badge)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
 
-### Frameworks & Development Tools
+### Databases & Data Storage
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+
+### Frameworks & Application Development
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### Development Tools & Platforms
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 01. [AI Talent Scout — Resume Screening Agent](https://github.com/Divyachitakana/AI_Resume_Screener)
+### 🧠 Generative AI & Intelligent Systems
+
+#### 01. [AI Solution Architect Pro](https://github.com/Divyachitakana/AI_Solution_Architech)
+
+An intelligent software architecture decision and planning platform that converts natural language project requirements into structured architecture recommendations, technology decisions and implementation roadmaps.
+
+**Key Features:**
+- AI-powered requirement analysis and completeness scoring.
+- Multi-factor architecture decision matrix.
+- Explainable technology stack recommendations.
+- What-if architecture simulations.
+- Infrastructure cost estimation and security risk analysis.
+- Architecture Decision Records, sprint planning and PDF report generation.
+
+**Tech Stack:** Python, FastAPI, React, TypeScript, Google Gemini API, SQLAlchemy, Mermaid.js, ReportLab.
+
+---
+
+#### 02. [AI Talent Scout — Resume Screening Agent](https://github.com/Divyachitakana/AI_Resume_Screener)
 
 A multi-agent resume screening and ranking system designed to evaluate candidate profiles against job requirements using Generative AI and retrieval-based techniques.
 
-**Key Focus:** Resume analysis, candidate evaluation, skill matching and ranking.
+**Key Features:**
+- Resume information extraction and analysis.
+- Multi-agent candidate evaluation.
+- Job requirement and skill matching.
+- Candidate scoring, ranking and summarization.
 
-**Technologies:** Python, Generative AI, LLMs, RAG, CrewAI, ChromaDB.
+**Tech Stack:** Python, Streamlit, Generative AI, LLMs, LangChain, CrewAI, ChromaDB.
 
 **Project Context:** Blackbucks Generative AI Internship.
 
 ---
 
-### 02. [AI-Assisted Threat Detection Dashboard](https://github.com/Divyachitakana/AI-Assisted-Threat-Detection-Dashboard)
+#### 03. [AI Quiz Master](https://github.com/Divyachitakana/AI-Quiz-Master)
 
-A security operations dashboard designed to support cybersecurity threat detection, monitoring and risk mitigation through machine learning and data analytics.
+An AI-powered learning and assessment platform that generates personalized quizzes from user prompts and uploaded study materials using Retrieval-Augmented Generation.
 
-**Key Focus:** Threat monitoring, security analytics and risk assessment.
+**Key Features:**
+- Topic-based AI quiz generation.
+- Document-based quiz generation using RAG.
+- PDF, DOCX and TXT document processing.
+- Configurable difficulty levels and quiz timers.
+- User authentication and performance analytics.
 
-**Technologies:** Python, FastAPI, Scikit-learn, Pandas, NumPy.
+**Tech Stack:** Python, FastAPI, React, Grok API, ChromaDB, SQLite, SQLAlchemy.
+
+---
+
+### 🌐 Machine Learning & Full-Stack Applications
+
+#### 04. [AgriVision V2 — Smart Farming Platform](https://github.com/Divyachitakana/AgriVision-Smart-Farming)
+
+A full-stack agricultural decision-support platform integrating machine learning, weather data and crop management tools into a unified smart farming dashboard.
+
+**Key Features:**
+- ML-powered plant disease classification using MobileNetV3 and ONNX Runtime.
+- Prediction confidence and uncertainty indicators.
+- Real-time weather monitoring and seven-day forecasts.
+- Crop management with persistent SQLite storage.
+- Rule-based irrigation recommendations.
+- Market revenue estimation and sustainability assessment.
+- Rule-based farmer assistant.
+
+**Tech Stack:** Python, FastAPI, ONNX Runtime, MobileNetV3, SQLite, Open-Meteo API, HTML, CSS, JavaScript, Chart.js.
+
+**Project Note:** The disease detection module uses a pretrained model for supported plant categories and provides advisory predictions rather than definitive agricultural diagnoses.
+
+---
+
+#### 05. [AI-Assisted Threat Detection Dashboard](https://github.com/Divyachitakana/AI-Assisted-Threat-Detection-Dashboard)
+
+An AI-assisted cybersecurity dashboard designed to support threat detection, security monitoring and risk assessment through machine learning and data analytics.
+
+**Key Features:**
+- Machine learning-based threat classification.
+- Security event monitoring and visualization.
+- Risk assessment and security analytics.
+- Interactive dashboard with backend API integration.
+
+**Tech Stack:** Python, FastAPI, Scikit-learn, Random Forest, React, TypeScript, Pandas, SQLite.
 
 **Project Context:** Infosys Springboard Virtual Internship.
 
 ---
 
-### 03. [AgriVision — Smart Farming](https://github.com/Divyachitakana/AgriVision-Smart-Farming)
+### ⚙️ Data Engineering & Data Pipelines
 
-A smart farming dashboard designed to present agricultural information through an interactive and user-friendly interface.
+#### 06. [Retail Sales Data Pipeline](https://github.com/Divyachitakana/Retail-Sales-Data-Pipeline)
 
-**Key Focus:** Agricultural management and data visualization.
+A modular Python and MySQL data engineering pipeline designed to process retail order records, enforce data quality rules and generate structured business reporting outputs.
 
-**Technologies:** HTML, Tailwind CSS, JavaScript, Chart.js.
+**Key Features:**
+- Data extraction and profiling.
+- Record-level validation and data quality checks.
+- Duplicate and superseded record handling.
+- Transactional database loading.
+- Row-level audit tracking.
+- Monthly sales aggregation and SQL-based reporting.
+- Repeat-run consistency verification.
+
+**Dataset Processing Results:**
+
+| Metric | Records |
+| :--- | ---: |
+| Input records | 50,000 |
+| Clean records | 49,000 |
+| Validation failures | 400 |
+| Superseded records | 600 |
+| Monthly reporting groups | 72 |
+
+**Tech Stack:** Python, Pandas, MySQL, SQLAlchemy, SQL.
+
+**Project Context:** Calibo AI Academy — Data Engineering Training.
 
 ---
 
-### 04. [AI Quiz Master](https://github.com/Divyachitakana/AI-Quiz-Master)
+#### 07. [Food Orders ETL-ELT Pipeline](https://github.com/Divyachitakana/Food-Orders-ETL-ELT-Pipeline)
 
-An AI-based quiz application exploring the use of technology in interactive learning and assessments.
+A comparative implementation of ETL and ELT workflows for processing food order data using Python-based transformations and database-side SQL operations.
 
-**Repository:** Explore the source code and project details through the link above.
+**Key Features:**
+- Modular data extraction, transformation and loading.
+- Duplicate removal and missing-value handling.
+- Date and financial data validation.
+- Delivery duration and derived feature calculations.
+- Python-based ETL and SQL-based ELT workflows.
+- Consistent target schema for both pipeline approaches.
 
----
+**Tech Stack:** Python, Pandas, MySQL, SQL, SQLAlchemy.
 
-### 05. [AI Solution Architect](https://github.com/Divyachitakana/AI_Solution_Architech)
+**Project Context:** Calibo AI Academy — Data Engineering Training.
 
-A project exploring AI application development and solution-oriented thinking.
-
-**Repository:** Explore the source code and project details through the link above.
+**Project Note:** The revised ELT implementation is pending end-to-end MySQL validation.
 
 ---
 
@@ -144,37 +255,51 @@ A project exploring AI application development and solution-oriented thinking.
 
 | Organization | Internship | Project |
 | :--- | :--- | :--- |
-| Infosys Springboard | Virtual Internship | Security Operations Dashboard for Threat Detection and Risk Mitigation Analytics |
+| Infosys Springboard | Virtual Internship | AI-Assisted Threat Detection Dashboard |
 | Blackbucks | Generative AI Internship | AI Resume Screening and Ranking Agent |
 
-Through these internships, I gained practical exposure to AI application development, machine learning, data analysis and collaborative project development.
+Through these internships, I gained practical exposure to AI application development, machine learning, Generative AI, data analysis and collaborative software development.
 
 ---
 
 ## 📚 Applied Learning — Calibo AI Academy
 
-Currently participating in a hands-on AI training program focused on developing practical technical skills and understanding real-world business challenges.
+Currently participating in a hands-on AI training program focused on developing technical skills, understanding business requirements and building practical data-driven solutions.
 
-### Business Use Cases & Practical Learning
+### Technical Learning
+
+- SQL and relational database management.
+- Python programming and data processing.
+- Pandas and NumPy for data manipulation.
+- Data quality assessment and validation.
+- ETL and ELT pipeline development.
+- Exploratory data analysis.
+- Power BI and business intelligence fundamentals.
+- Business use case analysis and solution design.
+
+### Business Use Cases & Practical Projects
 
 | Use Case | Focus Area |
 | :--- | :--- |
-| Food Orders | Data processing and data engineering |
-| Retail Analytics | Data analysis and business insights |
+| Retail Sales Data Pipeline | Data validation, transformation, audit tracking and reporting |
+| Food Orders ETL-ELT Pipeline | Comparative data engineering workflows |
+| Retail Category Intelligence | Exploratory data analysis and product performance |
 | Failed Delivery Reattempt Optimization | Business problem analysis, KPI definition and solution design |
 
-Documentation and permitted implementation materials will be added to dedicated repositories progressively.
+The training combines technical implementation with business-oriented problem-solving and collaborative learning.
 
 ---
 
 ## 🎓 Certifications & Professional Learning
 
-- **NPTEL** — Introduction to Machine Learning and Safe AI.
-- **Infosys Springboard** — Java, Python, Artificial Intelligence and Prompt Engineering.
-- **Oracle** — Oracle Cloud Infrastructure learning and certification.
-- **IIT Bombay Spoken Tutorial** — Technical learning and programming.
-- **Blackbucks** — Generative AI Internship.
-- **Calibo AI Academy** — Ongoing applied AI and technology training.
+| Organization | Learning Areas |
+| :--- | :--- |
+| NPTEL | Introduction to Machine Learning and Safe AI |
+| Infosys Springboard | Java, Python, Artificial Intelligence and Prompt Engineering |
+| Oracle | Oracle Cloud Infrastructure |
+| IIT Bombay Spoken Tutorial | Technical learning and programming |
+| Blackbucks | Generative AI Internship |
+| Calibo AI Academy | Ongoing applied AI and technology training |
 
 ---
 
@@ -184,12 +309,13 @@ Documentation and permitted implementation materials will be added to dedicated 
 
 **Final-Year Academic Project | In Progress**
 
-Exploring machine learning approaches for flight delay prediction, with an emphasis on identifying data leakage and improving model interpretability.
+Exploring machine learning approaches for flight delay prediction, with an emphasis on identifying data leakage, evaluating predictive performance and improving model interpretability.
 
 **Research Focus:**
 
-- Flight data analysis and preprocessing.
-- Feature selection and data leakage identification.
+- Large-scale flight data analysis and preprocessing.
+- Feature engineering and feature selection.
+- Identification and prevention of data leakage.
 - Machine learning model development and evaluation.
 - Explainable AI using SHAP.
 - Reliable and interpretable prediction outcomes.
@@ -199,11 +325,11 @@ Exploring machine learning approaches for flight delay prediction, with an empha
 ## 🌱 Currently Exploring
 
 - Generative AI and LLM-based applications.
-- Retrieval-Augmented Generation and AI agents.
-- Explainable Machine Learning.
-- Data Engineering and ETL/ELT workflows.
-- Data Analytics and Visualization.
-- Responsible AI and practical business solutions.
+- Retrieval-Augmented Generation and multi-agent systems.
+- Explainable Machine Learning and responsible AI.
+- Data Engineering and reliable ETL/ELT workflows.
+- Data Analytics and Business Intelligence.
+- Scalable backend systems and AI application development.
 
 ---
 
@@ -214,7 +340,7 @@ Exploring machine learning approaches for flight delay prediction, with an empha
 </p>
 
 <p align="center">
-  <a href="https://github.com/Divyachitakana">
+  <a href="https://github.com/Divyachitakana?tab=repositories">
     Explore my repositories and contribution activity
   </a>
 </p>
