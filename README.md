@@ -2,7 +2,7 @@
 <!-- Profile Banner -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0D9488&height=220&section=header&text=Divya%20Chitakana&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Aspiring%20AI%20%26%20Machine%20Learning%20Engineer&descSize=17&descAlignY=60" alt="Divya Chitakana Profile Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0D9488&height=180&section=header&text=Divya%20Chitakana&fontSize=45&fontColor=FFFFFF" alt="Profile Banner"/>
 </p>
 
 <h1 align="center">Hi, I'm Divya Chitakana 👋</h1>
